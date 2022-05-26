@@ -1,0 +1,1 @@
+![SMACK DOWN TAKE THAT JONALD](https://static.politico.com/2d/72/d49aeb824576960d1b6eb0edbb9e/94th-academy-awards-show-34517.jpg)
